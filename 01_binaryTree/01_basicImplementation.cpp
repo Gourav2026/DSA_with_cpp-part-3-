@@ -33,14 +33,14 @@ void displayInorder(Node* root){
 void displayPreorder(Node* root){
   if(root== NULL) return;
   cout<<root->val<<" ";
-  displayInorder(root->left);
-  displayInorder(root->right);
+  displayPreorder(root->left);
+  displayPreorder(root->right);
 }
 
 void displayPostorder(Node* root){
   if(root== NULL) return;
-  displayInorder(root->left);
-  displayInorder(root->right);
+  displayPostorder(root->left);
+  displayPostorder(root->right);
   cout<<root->val<<" ";
 }
 
