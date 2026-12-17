@@ -53,7 +53,7 @@ int main(){
     c->left=f;
     c->right=g;
 
-   LevelOrderTraversal(a);
+    LevelOrderTraversal(a);
 
    
 }
